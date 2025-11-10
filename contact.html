@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Get Involved - OGEN</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container-lg">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <div class="logo-wrapper">                    <img src="img/logo.png" class="logo-image">
+                    <span class="logo-text">OGEN</span>
+
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Get Involved</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-success ms-3">Donate</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-success text-white py-5">
+        <div class="container-lg">
+            <h1 class="display-4 fw-bold mb-3 animate-fade-in">Get Involved</h1>
+            <p class="lead">Join the Movement - Support OGEN Today</p>
+        </div>
+    </section>
+
+    <!-- Get Involved Options -->
+    <section class="py-5">
+        <div class="container-lg">
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3 animate-on-scroll">
+                    <div class="get-involved-card text-center p-4 bg-light rounded-4">
+                        <div class="mb-3 fs-1">🤝</div>
+                        <h4 class="fw-bold">Volunteer</h4>
+                        <p class="text-muted mb-3">Give your time and skills to empower girls in our programs.</p>
+                        <a href="#contact-form" class="btn btn-sm btn-success">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll">
+                    <div class="get-involved-card text-center p-4 bg-light rounded-4">
+                        <div class="mb-3 fs-1">💚</div>
+                        <h4 class="fw-bold">Donate</h4>
+                        <p class="text-muted mb-3">Your contributions directly support girls' empowerment initiatives.</p>
+                        <a href="#contact-form" class="btn btn-sm btn-success">Donate Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll">
+                    <div class="get-involved-card text-center p-4 bg-light rounded-4">
+                        <div class="mb-3 fs-1">🤲</div>
+                        <h4 class="fw-bold">Partner</h4>
+                        <p class="text-muted mb-3">Collaborate with us to expand our impact and reach.</p>
+                        <a href="#contact-form" class="btn btn-sm btn-success">Contact Us</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll">
+                    <div class="get-involved-card text-center p-4 bg-light rounded-4">
+                        <div class="mb-3 fs-1">📢</div>
+                        <h4 class="fw-bold">Advocate</h4>
+                        <p class="text-muted mb-3">Spread awareness about girls' empowerment and our mission.</p>
+                        <a href="#contact-form" class="btn btn-sm btn-success">Share Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="py-5 bg-light" id="contact-form">
+        <div class="container-lg">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Send us a Message</h2>
+                    <form class="contact-form" id="contact-form-element">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email Address</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label fw-bold">Subject</label>
+                            <select class="form-select" id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="volunteer">I want to volunteer</option>
+                                <option value="donate">I want to donate</option>
+                                <option value="partner">I want to partner</option>
+                                <option value="inquiry">General inquiry</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Contact Information</h2>
+                    <div class="mb-4">
+                        <h5 class="text-success fw-bold">Address</h5>
+                        <p>Osiligi Empowerment Center<br>Narok Town, Narok County<br>Kenya</p>
+                    </div>
+                    <div class="mb-4">
+                        <h5 class="text-success fw-bold">Email</h5>
+                        <p><a href="mailto:info@ogen.org" class="text-success text-decoration-none">info@ogen.org</a></p>
+                    </div>
+                    <div class="mb-4">
+                        <h5 class="text-success fw-bold">Phone</h5>
+                        <p><a href="tel:+254123456789" class="text-success text-decoration-none">+254 123 456 789</a></p>
+                    </div>
+                    <div class="mb-4">
+                        <h5 class="text-success fw-bold">Postal Address</h5>
+                        <p>P.O. Box 123<br>Narok Town, Kenya</p>
+                    </div>
+                    <div class="mt-5">
+                        <h5 class="text-success fw-bold mb-3">Follow Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn btn-outline-success rounded-circle p-3">f</a>
+                            <a href="#" class="btn btn-outline-success rounded-circle p-3">in</a>
+                            <a href="#" class="btn btn-outline-success rounded-circle p-3">tw</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5">
+        <div class="container-lg">
+            <h2 class="fw-bold mb-4 text-center">Find Us</h2>
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8387477662776!2d35.8954!3d-1.1295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMcKwMDcnNDYuMiJTIDM1wrA1Myc0NS4xIkU!5e0!3m2!1sen!2ske!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container-lg">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">OGEN</h5>
+                    <p class="text-muted">Empowering girls, transforming communities.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="programs.html" class="text-muted text-decoration-none">Programs</a></li>
+                        <li><a href="gallery.html" class="text-muted text-decoration-none">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Contact</h6>
+                    <p class="text-muted">Narok Town, Kenya<br>Email: info@ogen.org<br>Phone: +254 123 456 789</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="text-success text-decoration-none">Facebook</a>
+                        <a href="#" class="text-success text-decoration-none">Instagram</a>
+                        <a href="#" class="text-success text-decoration-none">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary mt-4">
+            <p class="text-center text-muted mb-0">&copy; 2025 OGEN. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
